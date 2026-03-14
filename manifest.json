@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Arabic OCR Capture",
+  "version": "1.0",
+  "description": "Capture a selected region and extract Arabic text using Google Cloud Vision API.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://vision.googleapis.com/*"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "arabic-ocr-capture@example.com",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["none"],
+        "optional": []
+      }
+    }
+  },
+  "action": {
+    "default_title": "Capture Arabic OCR",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}

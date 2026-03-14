@@ -1,0 +1,14 @@
+Modify the previously generated Firefox extension, 'Arabic OCR Capture', to improve the readability of the extracted text. The user reports that the text is light-colored and hard to read against the white background of the results modal.
+
+Task:
+Update the CSS applied to the draggable modal overlay (defined in content.js or a injected stylesheet) to implement a "Dark Mode" theme.
+
+Requirements:
+
+Set the modal's background color to dark gray or black (#1e1e1e or #000000).
+
+Set the text color to white or light gray (#ffffff or #f0f0f0) to ensure high contrast.
+
+Ensure the 'Copy to Clipboard' button style is also updated to be visible and distinct against the new dark background.
+
+(Optional but recommended) Add a light border (#444) to the modal to define its edges against the webpage content."

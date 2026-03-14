@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 10px;
+      font-family: sans-serif;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin: 8px 0;
+      box-sizing: border-box;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      cursor: pointer;
+      background: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      margin-top: 5px;
+    }
+    button#capture-btn {
+      background: #28a745;
+    }
+    .status {
+      margin-top: 5px;
+      font-size: 12px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <h3>Arabic OCR Settings</h3>
+  <label for="apiKey">Google Cloud Vision API Key:</label>
+  <input type="password" id="apiKey" placeholder="Enter API Key">
+  <button id="save-btn">Save Key</button>
+  <div id="save-status" class="status"></div>
+  <hr>
+  <button id="capture-btn">Start Selection</button>
+  <script src="popup.js"></script>
+</body>
+</html>

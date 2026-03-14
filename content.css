@@ -1,0 +1,93 @@
+/* Selection Overlay */
+#aracap-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 999999;
+  cursor: crosshair;
+}
+
+#aracap-selection-rect {
+  position: absolute;
+  border: 2px dashed #fff;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.3);
+}
+
+/* Result Modal (Dark Mode Theme) */
+#aracap-modal {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 450px;
+  background: #1e1e1e;
+  color: #f0f0f0;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  z-index: 1000000;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+  text-align: right;
+  border: 1px solid #444;
+}
+
+#aracap-modal h3 {
+  margin-top: 0;
+  color: #fff;
+  border-bottom: 1px solid #333;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+#aracap-modal-text {
+  width: 100%;
+  height: 200px;
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  font-size: 18px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-y: auto;
+  background: #2d2d2d;
+  color: #ffffff;
+}
+
+#aracap-modal-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-start;
+}
+
+#aracap-modal button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+#aracap-copy-btn {
+  background: #007bff;
+  color: #fff;
+}
+
+#aracap-copy-btn:hover {
+  background: #0056b3;
+}
+
+#aracap-close-btn {
+  background: #444;
+  color: #eee;
+}
+
+#aracap-close-btn:hover {
+  background: #555;
+}
